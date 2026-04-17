@@ -1,54 +1,41 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
+
   <title>Click Here for XXX</title>
 
-  <!-- OG Tags -->
+  <!-- Open Graph (IMPORTANT for preview image) -->
   <meta property="og:title" content="Click Here for XXX" />
   <meta property="og:description" content="Check this out now 👆" />
   <meta property="og:image" content="https://viral-link-five.vercel.app/thumbnail.png" />
   <meta property="og:url" content="https://viral-link-five.vercel.app/" />
   <meta property="og:type" content="website" />
 
-  <!-- Twitter -->
+  <!-- Twitter Preview -->
   <meta name="twitter:card" content="summary_large_image" />
 
   <script src="https://cdn.tailwindcss.com"></script>
-</head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Click Here for XXX</title>
-  
-  <!-- Tailwind CSS CDN -->
-  <script src="https://cdn.tailwindcss.com"></script>
-  
-  <style>
-    /* Pulsing animation: zoom in and out every 1 second */
-    @keyframes pulseZoom {
-      0%, 100% {
-        transform: scale(1);
-      }
-      50% {
-        transform: scale(1.1);
-      }
-    }
 
+  <style>
+    @keyframes pulseZoom {
+      0%, 100% { transform: scale(1); }
+      50% { transform: scale(1.1); }
+    }
     .pulse-zoom {
       animation: pulseZoom 1s ease-in-out infinite;
     }
   </style>
 </head>
+
 <body class="flex items-center justify-center min-h-screen bg-gray-100">
   
-  <!-- Centered Pulsing Button -->
   <button 
-  onclick="window.open('https://youtube.com/shorts/vxuaTIMOIpQ?feature=share', '_blank')" 
-  class="pulse-zoom bg-blue-500 text-white px-6 py-3 text-lg font-semibold rounded-lg shadow-md hover:bg-blue-600 transition-colors">
-  Click Here for XXX 👆 (‿ˠ‿) Ɑ͞ ̶͞ ̶͞ ̶͞ لں͞
-</button>
+    onclick="window.open('https://youtube.com/shorts/vxuaTIMOIpQ?feature=share', '_blank')" 
+    class="pulse-zoom bg-blue-500 text-white px-6 py-3 text-lg font-semibold rounded-lg shadow-md hover:bg-blue-600 transition-colors">
+    Click Here for XXX 👆 (‿ˠ‿)
+  </button>
 
 </body>
 </html>
